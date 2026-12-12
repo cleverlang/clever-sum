@@ -1,0 +1,6 @@
+[package]
+name = "cleversum"
+
+[[bin]]
+name = "cleversum"
+entry = "src/main.clvr"

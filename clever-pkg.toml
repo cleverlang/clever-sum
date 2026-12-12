@@ -1,0 +1,6 @@
+[registry]
+license = "Apache-2.0 WITH LLVM-exception"
+name = "cleversum"
+version = "0.1.0"
+description = "Sum unsigned decimal columns in delimited files."
+keywords = ["cli", "sum"]
